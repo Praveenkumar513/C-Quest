@@ -1,0 +1,25 @@
+CQUEST – ANDROID OFFLINE PWA
+
+This update adds an installable Android PWA, offline caching, app manifest and icons.
+Existing app scripts and styles are retained. Google Fonts links are removed so no external
+font request is required; the existing CSS font fallbacks are used offline.
+
+FIRST INSTALL REQUIRES HTTPS
+Service workers work on HTTPS or localhost. Deploy this folder to an HTTPS static host
+(such as GitHub Pages or Netlify). Do not open index.html using file:// on Android.
+
+ANDROID INSTALL
+1. Deploy the contents of this folder to an HTTPS website.
+2. Open the URL in Google Chrome on Android while online.
+3. Wait for the first visit to finish and cache the app files.
+4. Open Chrome's three-dot menu and choose Install app or Add to Home screen.
+5. Launch CQuest from its home-screen icon.
+6. Turn on Airplane mode and reopen it to test offline use.
+
+UPDATING
+When changing app files, increment CACHE_VERSION in service-worker.js (v1 -> v2),
+then open the hosted app online once to refresh its offline cache.
+
+Progress and Code Lab editor state are stored in browser localStorage on this device.
+Clearing Chrome site data can erase that data. The in-browser C interpreter is a learning
+interpreter, not a full native GCC compiler.
